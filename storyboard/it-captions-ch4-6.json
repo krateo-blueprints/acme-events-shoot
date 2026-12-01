@@ -1,0 +1,448 @@
+{
+ "ch4-hand": [
+  {
+   "en": "14:00, developer. Spring Summit opens tomorrow. No ticket this time.",
+   "it": "14:00, sviluppatore. Lo Spring Summit apre domani. Questa volta niente ticket.",
+   "note": "storyboard STORY[4]['open'], verbatim"
+  },
+  {
+   "en": "Luca finds EventSite under Blueprints and orders one for Spring Summit. No ticket.",
+   "it": "Luca trova EventSite tra le Blueprints e ne ordina uno per lo Spring Summit. Niente ticket.",
+   "note": "storyboard chapter 4 hand script, verbatim"
+  },
+  {
+   "en": "{NAME} in {NAMESPACE}. The sizes come from an old ticket.",
+   "it": "{NAME} in {NAMESPACE}. Le dimensioni vengono da un vecchio ticket.",
+   "note": "f-string. runtime values: composition name (spring-summit), namespace (demo-system). storyboard verbatim"
+  },
+  {
+   "en": "Review, then create. The portal opens the new event site.",
+   "it": "Review, poi create. Il portale apre il nuovo sito.",
+   "note": "storyboard verbatim"
+  },
+  {
+   "en": "The blast radius: what is written, where, before it is written.",
+   "it": "Il raggio d'azione: cosa viene scritto e dove, prima che venga scritto.",
+   "note": "emitted by the shared confirm() helper (Confirm create). Reused verbatim from takes/ch2-a-seg2/cues-it.json"
+  },
+  {
+   "en": "Kubernetes answered in {m} min {s} s.",
+   "it": "Kubernetes ha risposto in {m} min {s} s.",
+   "note": "wait_captioned. runtime values: minutes and seconds of the real wait. My wording - see the .md"
+  },
+  {
+   "en": "Not synced: the request is higher than the limit, and Kubernetes refuses the Deployment.",
+   "it": "Non sincronizzato: la richiesta supera il limite e Kubernetes rifiuta il Deployment.",
+   "note": "storyboard verbatim"
+  },
+  {
+   "en": "Marta's page shows it too, failing first.",
+   "it": "Anche la pagina di Marta lo mostra, in cima.",
+   "note": "storyboard verbatim. The storyboard carries 'failing first' as 'in cima', the phrasing chapter 3 established ('quelli in errore in cima')"
+  },
+  {
+   "en": "Luca fixes the value where he set it.",
+   "it": "Luca corregge il valore dove l'aveva impostato.",
+   "note": "storyboard verbatim"
+  },
+  {
+   "en": "The confirm names the write before it happens: one update to this event site, and the spec it will have.",
+   "it": "La conferma nomina la scrittura prima che avvenga: un solo update di questo sito dell'evento, e lo spec che avrà.",
+   "note": "The recorder deliberately replaced the storyboard's English here (the storyboard's claim is false on frontend 1.6.96), so the storyboard's Italian line cannot be used. My wording - see the .md"
+  },
+  {
+   "en": "The blast radius: what is written, where, before it is written.",
+   "it": "Il raggio d'azione: cosa viene scritto e dove, prima che venga scritto.",
+   "note": "second confirm (Confirm update), same helper, same settled line"
+  },
+  {
+   "en": "Synced: Kubernetes accepted it after {m} min {s} s.",
+   "it": "Synced: Kubernetes l'ha accettato dopo {m} min {s} s.",
+   "note": "wait_captioned. runtime values: minutes and seconds. My wording - see the .md"
+  },
+  {
+   "en": "Ready {m} min {s} s later.",
+   "it": "Ready {m} min {s} s dopo.",
+   "note": "wait_captioned. runtime values: minutes and seconds. My wording - see the .md"
+  },
+  {
+   "en": "Synced, then Ready. The feedback form and the VM first, then the web app.",
+   "it": "Synced, poi Ready. Prima il modulo e la VM, poi la web app.",
+   "note": "storyboard verbatim"
+  },
+  {
+   "en": "One page, every event site healthy.",
+   "it": "Una pagina, e tutti i siti sono in salute.",
+   "note": "storyboard verbatim"
+  }
+ ],
+ "ch4-hand-seg2": [
+  {
+   "en": "Someone deletes the check-in VM by hand in the Google Cloud console.",
+   "it": "Qualcuno cancella a mano la VM del check-in nella console di Google Cloud.",
+   "note": "storyboard verbatim"
+  },
+  {
+   "en": "Config Connector notices the VM is missing and creates it again, as the event site declares it.",
+   "it": "Config Connector si accorge che la VM manca e la ricrea, come il sito dell'evento la dichiara.",
+   "note": "storyboard verbatim"
+  },
+  {
+   "en": "Config Connector created it again after {m} min {s} s.",
+   "it": "Config Connector l'ha ricreata dopo {m} min {s} s.",
+   "note": "wait_captioned. runtime values: minutes and seconds. Verb from the storyboard's own strip ('Config Connector l'ha ricreata!'); the time clause is mine - see the .md"
+  },
+  {
+   "en": "Ready in minutes. The platform keeps the refusal on record. At 15:30 another team orders.",
+   "it": "Pronto in pochi minuti. La piattaforma tiene traccia del rifiuto. Alle 15:30 ordina un altro team.",
+   "note": "storyboard STORY[4]['close'], verbatim"
+  }
+ ],
+ "ch4-agent": [
+  {
+   "en": "{NAME}: the same order, the same sizes from the old ticket.",
+   "it": "{NAME}: lo stesso ordine, le stesse dimensioni dal vecchio ticket.",
+   "note": "f-string. runtime value: composition name (cloud-meetup-turin). storyboard verbatim"
+  },
+  {
+   "en": "The blast radius: one meetup site, in this namespace, before it is written.",
+   "it": "Il raggio d'azione: un solo meetup site, in questo namespace, prima che venga scritto.",
+   "note": "Not in the storyboard. Built on the settled blast-radius line - see the .md"
+  },
+  {
+   "en": "Kubernetes answered in {m} min {s} s.",
+   "it": "Kubernetes ha risposto in {m} min {s} s.",
+   "note": "wait_captioned. runtime values: minutes and seconds. Same line as ch4-hand"
+  },
+  {
+   "en": "Luca asks Agentiko instead of reading the conditions himself.",
+   "it": "Luca chiede ad Agentiko invece di leggere lui le condition.",
+   "note": "storyboard verbatim"
+  },
+  {
+   "en": "Agentiko reads what Luca may read: the conditions and the apiserver's refusal.",
+   "it": "Agentiko legge ciò che Luca può leggere: le condition e il rifiuto dell'apiserver.",
+   "note": "storyboard verbatim"
+  },
+  {
+   "en": "Agentiko read the conditions — Agentiko's turn took {m} min {s} s.",
+   "it": "Agentiko ha letto le condition — il turno di Agentiko è durato {m} min {s} s.",
+   "note": "t.waited(). runtime values: minutes and seconds. Tail reused verbatim from takes/ch1-b/cues-it.json"
+  },
+  {
+   "en": "The fix: raise the CPU limit to {CPU_LIMIT_GOOD} in the meetup site's {SPEC_FIELD}.",
+   "it": "La correzione: alzare il limite di CPU a {CPU_LIMIT_GOOD} nelle {SPEC_FIELD} del meetup site.",
+   "note": "f-string; runtime values CPU_LIMIT_GOOD=1 and SPEC_FIELD=resources. storyboard verbatim. EITHER/OR: if the agent's number is not 1 the recorder emits instead \"The fix: Agentiko raises the CPU limit in the meetup site's {SPEC_FIELD}.\" -> \"La correzione: Agentiko alza il limite di CPU nelle {SPEC_FIELD} del meetup site.\" Count is 1 either way"
+  },
+  {
+   "en": "Agentiko changes nothing itself. The portal asks Luca first.",
+   "it": "Agentiko non cambia nulla da solo. Il portale chiede prima a Luca.",
+   "note": "storyboard verbatim"
+  },
+  {
+   "en": "Synced: Kubernetes accepted it after {m} min {s} s.",
+   "it": "Synced: Kubernetes l'ha accettato dopo {m} min {s} s.",
+   "note": "wait_captioned. runtime values: minutes and seconds"
+  },
+  {
+   "en": "Ready {m} min {s} s later.",
+   "it": "Ready {m} min {s} s dopo.",
+   "note": "wait_captioned. runtime values: minutes and seconds"
+  },
+  {
+   "en": "Synced, then Ready.",
+   "it": "Synced, poi Ready.",
+   "note": "storyboard verbatim"
+  },
+  {
+   "en": "Agentiko proposed it. Luca confirmed it. The platform wrote it once.",
+   "it": "L'ha proposto Agentiko. L'ha confermato Luca. La piattaforma l'ha scritto una volta sola.",
+   "note": "Not in the storyboard (its agent track ends at 'Synced, poi Ready'). My wording - see the .md"
+  }
+ ],
+ "ch5-hand": [
+  {
+   "en": "15:30, on call. Nobody files a ticket. The alert does.",
+   "it": "15:30, SRE di turno. Nessuno apre un ticket. Lo fa l'allarme.",
+   "note": "storyboard STORY[5]['open'], verbatim"
+  },
+  {
+   "en": "Another team orders an event site. Its health check path is {BAD_PATH}.",
+   "it": "Un altro team ordina il sito del suo evento. Il suo health check è {BAD_PATH}.",
+   "note": "f-string. runtime value: BAD_PATH=/healthz. storyboard verbatim - note it says 'il suo health check', not 'il path del suo health check'; kept as the storyboard has it"
+  },
+  {
+   "en": "Their convention is {BAD_PATH}. The event site's web server answers 404 there.",
+   "it": "La loro convenzione è {BAD_PATH}. Il web server del sito dell'evento lì risponde 404.",
+   "note": "f-string. runtime value: BAD_PATH. Assembled from the storyboard's chapter-5 beat ('il loro web server su quel path risponde 404'), not from a script caption - see the .md"
+  },
+  {
+   "en": "The blast radius: one event site, in this namespace, before it is written.",
+   "it": "Il raggio d'azione: un solo sito dell'evento, in questo namespace, prima che venga scritto.",
+   "note": "Not in the storyboard. Built on the settled blast-radius line - see the .md"
+  },
+  {
+   "en": "Ordered. Krateo creates the feedback form and the check-in VM, then the web app.",
+   "it": "Ordinato. Krateo crea il modulo di feedback e la VM di check-in, poi la web app.",
+   "note": "Not in the storyboard. Built from chapter 2's 'S1 crea il Form e la VM. S2 avvia la web app.' and chapter 4's 'Prima il modulo e la VM, poi la web app.' - see the .md"
+  },
+  {
+   "en": "The web app starts, then keeps restarting.",
+   "it": "La web app parte, poi continua a riavviarsi.",
+   "note": "storyboard verbatim"
+  },
+  {
+   "en": "The liveness probe fails, so the kubelet restarts the container — {n} times so far.",
+   "it": "La liveness probe fallisce, quindi il kubelet riavvia il container — {n} volte finora.",
+   "note": "f-string. runtime value: the restart count read with kubectl. First clause is the storyboard's own failure note; the tail is mine - see the .md"
+  },
+  {
+   "en": "Kubernetes writes an Unhealthy event each time. Six in fifteen minutes fire the alert.",
+   "it": "Kubernetes scrive un evento Unhealthy ogni volta. Sei in quindici minuti fanno scattare l'allarme.",
+   "note": "Built from the storyboard's failure note ('scatta l'allarme sre-probe-failing (6 eventi Unhealthy in 15 minuti)') - see the .md"
+  }
+ ],
+ "ch5-hand-seg2": [
+  {
+   "en": "Kubernetes reported the failing check six times in 15 minutes. The alert fired, and an incident opened.",
+   "it": "Kubernetes ha segnalato il controllo fallito sei volte in 15 minuti. L'allarme è scattato e si è aperto un incidente.",
+   "note": "storyboard verbatim"
+  },
+  {
+   "en": "The root cause, with the evidence it was read from: the probe's 404 on {BAD_PATH}.",
+   "it": "La causa, con le prove da cui è stata letta: il 404 della probe su {BAD_PATH}.",
+   "note": "f-string. runtime value: BAD_PATH=/healthz. storyboard verbatim"
+  },
+  {
+   "en": "Every step of the reasoning cites the evidence it was read from.",
+   "it": "Ogni passo del ragionamento cita le prove da cui è stato letto.",
+   "note": "Not in the storyboard as a caption. Built on its own 'le prove da cui è stata letta' - see the .md"
+  },
+  {
+   "en": "The fix is one value of the event site: its health check path back to {GOOD_PATH}.",
+   "it": "La correzione è un valore del sito dell'evento: il path dell'health check torna a {GOOD_PATH}.",
+   "note": "f-string. runtime value: GOOD_PATH=/. storyboard verbatim"
+  },
+  {
+   "en": "Apply sends that write as Sara, with her own permissions. Nothing is written yet.",
+   "it": "Apply invia quella scrittura con l'identità di Sara e i suoi permessi. Nulla è ancora stato scritto.",
+   "note": "Built from the storyboard's Prima delle riprese row ('Apply invia la correzione di un incidente con l'identità di chi la applica') and chapter 1's 'Nulla viene scritto finché una persona non conferma.' - see the .md"
+  },
+  {
+   "en": "The confirm shows the one field it changes, on the event site itself, not its Deployment.",
+   "it": "La conferma mostra l'unico campo che cambia, sul sito dell'evento stesso, non sul suo Deployment.",
+   "note": "storyboard verbatim. Emitted by this recorder's confirm(), which takes its caption from the call site"
+  },
+  {
+   "en": "Applied. The controller now runs the verify script in its read-only sandbox.",
+   "it": "Applicata. Ora il controller esegue lo script di verifica nella sua sandbox in sola lettura.",
+   "note": "Not in the storyboard. 'in sola lettura' is the storyboard's own phrase - see the .md"
+  },
+  {
+   "en": "Verify reads the web app back: no restarts, the check passes. Resolved.",
+   "it": "La verifica rilegge la web app: niente riavvii, il controllo passa. Resolved.",
+   "note": "storyboard verbatim"
+  },
+  {
+   "en": "Fixed at the source: the next deploy keeps the fix.",
+   "it": "Corretto alla fonte: il prossimo deploy mantiene la correzione.",
+   "note": "storyboard verbatim"
+  },
+  {
+   "en": "Resolved and verified. Two failures today, both fixed. Will they happen again tomorrow?",
+   "it": "Risolto e verificato. Due errori oggi, entrambi corretti. Si ripeteranno domani?",
+   "note": "storyboard STORY[5]['close'], verbatim"
+  }
+ ],
+ "ch5-agent": [
+  {
+   "en": "Sara asks Agentiko to handle it.",
+   "it": "Sara chiede ad Agentiko di gestirlo.",
+   "note": "storyboard verbatim"
+  },
+  {
+   "en": "Agentiko restates the cause and where it read it.",
+   "it": "Agentiko riformula la causa e dove l'ha letta.",
+   "note": "storyboard verbatim"
+  },
+  {
+   "en": "Agentiko read the incident — Agentiko's turn took {m} min {s} s.",
+   "it": "Agentiko ha letto l'incidente — il turno di Agentiko è durato {m} min {s} s.",
+   "note": "t.waited(). runtime values: minutes and seconds. Tail reused verbatim from takes/ch1-b/cues-it.json"
+  },
+  {
+   "en": "The fix: the meetup site's health check path back to {GOOD_PATH}.",
+   "it": "La correzione: il path dell'health check del meetup site torna a {GOOD_PATH}.",
+   "note": "f-string. runtime value: GOOD_PATH=/. storyboard verbatim"
+  },
+  {
+   "en": "Agentiko changes nothing itself. Sara confirms the one write.",
+   "it": "Agentiko non cambia nulla da solo. Sara conferma l'unica scrittura.",
+   "note": "First clause storyboard verbatim (chapter 4's agent track); second clause built on 'Marta conferma ogni scrittura' - see the .md"
+  },
+  {
+   "en": "The patch is in. Sara records it on the incident, and the controller verifies.",
+   "it": "La patch è scritta. Sara la registra sull'incidente, e il controller verifica.",
+   "note": "CONDITIONAL — emitted ONLY if the incident is still Open after the patch lands, i.e. the recorder has to press the page's own \"I applied it\". If the incident moves to Verifying on its own this line is NOT emitted and ch5-agent is 9 captions, not 10. Check the recorder's log before zipping. My wording - see the .md"
+  },
+  {
+   "en": "The controller now runs the verify script in its read-only sandbox.",
+   "it": "Ora il controller esegue lo script di verifica nella sua sandbox in sola lettura.",
+   "note": "Not in the storyboard; same construction as ch5-hand-seg2's 'Applicata. Ora il controller…' minus the opening word - see the .md"
+  },
+  {
+   "en": "Sara confirmed. Verify passes, the incident resolves.",
+   "it": "Sara conferma. La verifica passa, l'incidente si risolve.",
+   "note": "storyboard verbatim. The storyboard's Italian is present tense where this English is past; kept as the storyboard has it"
+  },
+  {
+   "en": "The meetup site is Ready again, {m} min {s} s after the fix.",
+   "it": "Il meetup site è di nuovo Ready, {m} min {s} s dopo la correzione.",
+   "note": "wait_captioned. runtime values: minutes and seconds. Not in the storyboard - see the .md"
+  },
+  {
+   "en": "Fixed at the source: the next deploy keeps the fix.",
+   "it": "Corretto alla fonte: il prossimo deploy mantiene la correzione.",
+   "note": "storyboard verbatim, same line as ch5-hand-seg2"
+  }
+ ],
+ "ch6-hand": [
+  {
+   "en": "17:30, head of platform. Two failures today. Paolo wants neither tomorrow.",
+   "it": "17:30, head of platform. Due errori oggi. Domani Paolo non ne vuole nemmeno uno.",
+   "note": "storyboard STORY[6]['open'], verbatim"
+  },
+  {
+   "en": "Paolo doesn't wait for 02:00. He runs the review now.",
+   "it": "Paolo non aspetta le 02:00. Lancia la review adesso.",
+   "note": "storyboard verbatim"
+  },
+  {
+   "en": "The blast radius: what is written, where, before it is written.",
+   "it": "Il raggio d'azione: cosa viene scritto e dove, prima che venga scritto.",
+   "note": "confirm() helper (Confirm create). Reused verbatim from takes/ch2-a-seg2/cues-it.json"
+  },
+  {
+   "en": "The run starts as a Job from the nightly review's own CronJob: {job}.",
+   "it": "Il run parte come Job dal CronJob della review notturna: {job}.",
+   "note": "f-string. runtime value: the Job's name, read from the apiserver. Not in the storyboard - see the .md"
+  },
+  {
+   "en": "The run reads the whole day: incidents, failed compositions, error patterns.",
+   "it": "La review legge tutta la giornata: incidenti, composition fallite, pattern di errore.",
+   "note": "storyboard verbatim. The storyboard says 'La review' where this English says 'The run'; kept as the storyboard has it"
+  },
+  {
+   "en": "Completed — the review took {m} min {s} s to read the day.",
+   "it": "Completed — la review ha letto la giornata in {m} min {s} s.",
+   "note": "f-string. runtime values: minutes and seconds. Not in the storyboard - see the .md"
+  },
+  {
+   "en": "What it proposes, today's run first.",
+   "it": "Cosa propone, il run di oggi in cima.",
+   "note": "CHANGED IN THE RECORDER after this file was written: rec_ch6.py:408 now says \"today's run first\" where it said \"newest first\", so the storyboard's \"Cosa propone, dalla più recente.\" no longer tracks the English and cannot be used as it stands. \"Cosa propone\" is the storyboard's own opening, verbatim; \"in cima\" is the settled rendering of first-in-a-list (chapter 3's \"quelli in errore in cima\", already reused for ch4-hand #8); \"il run\" is this key's own word for a review run (#4, \"Il run parte come Job…\"). My wording - see the .md"
+  },
+  {
+   "en": "The evidence: {C4}'s refusal and {C5}'s incident. The change: the blueprint itself.",
+   "it": "Le prove: il rifiuto di {C4} e l'incidente di {C5}. La modifica: la blueprint stessa.",
+   "note": "f-string. runtime values: the two composition names (spring-summit, devday-milan). storyboard verbatim"
+  },
+  {
+   "en": "The model proposed {proposed}. Paolo settles it: {want}.",
+   "it": "Il modello ha proposto {proposed}. Decide Paolo: {want}.",
+   "note": "CONDITIONAL — emitted ONLY if the drawer's prefilled repository is not krateo-blueprints/event-site (the 2026-10-06 rehearsal prefilled krateo-platformops/frontend, so expect it). If the prefill already matches, this line is NOT emitted and ch6-hand is 13 captions, not 14. SECOND VARIANT: if the proposal names no repository at all the recorder emits \"The model named no repository. Paolo settles it: {want}.\" -> \"Il modello non ha indicato nessun repository. Decide Paolo: {want}.\" runtime values: the proposed repo and the wanted repo. My wording - see the .md"
+  },
+  {
+   "en": "A change request against {want}, opened from the review.",
+   "it": "Una change request su {want}, aperta dalla review.",
+   "note": "f-string. runtime value: krateo-blueprints/event-site. storyboard verbatim"
+  },
+  {
+   "en": "The blast radius: what is written, where, before it is written.",
+   "it": "Il raggio d'azione: cosa viene scritto e dove, prima che venga scritto.",
+   "note": "second confirm (Confirm 2 writes), same helper, same settled line"
+  },
+  {
+   "en": "Confirmed. Krateo commits the file to a branch and opens the pull request.",
+   "it": "Confermato. Krateo committa il file su un branch e apre la pull request.",
+   "note": "Adapted from the settled 'Confermato. Krateo committa i file e apre la change request.' - this English is singular, names the branch, and says pull request - see the .md"
+  },
+  {
+   "en": "The platform changes through a reviewed change, like any other.",
+   "it": "La piattaforma cambia con una modifica revisionata, come qualsiasi altra.",
+   "note": "storyboard verbatim"
+  },
+  {
+   "en": "The blueprint's change request is open. Once it merges, tomorrow's teams get a form that won't let them make today's mistakes.",
+   "it": "La change request sulla blueprint è aperta. Una volta approvata, domani i team avranno un form che non lascia ripetere gli errori di oggi.",
+   "note": "storyboard STORY[6]['close'], verbatim"
+  }
+ ],
+ "ch6-agent": [
+  {
+   "en": "Paolo asks Agentiko to review the day.",
+   "it": "Paolo chiede ad Agentiko di rivedere la giornata.",
+   "note": "storyboard verbatim"
+  },
+  {
+   "en": "Agentiko read the page — Agentiko's turn took {m} min {s} s.",
+   "it": "Agentiko ha letto la pagina — il turno di Agentiko è durato {m} min {s} s.",
+   "note": "t.waited(). runtime values: minutes and seconds. EITHER/OR with the next entry's branch: if Agentiko drove the run itself the recorder emits \"Agentiko went to start the run itself — Agentiko's turn took {m} min {s} s.\" -> \"Agentiko ha provato ad avviare il run da solo — il turno di Agentiko è durato {m} min {s} s.\" Count is 1 either way - see the .md"
+  },
+  {
+   "en": "Agentiko starts nothing itself. The run starts when Paolo confirms.",
+   "it": "Agentiko non avvia nulla da solo. La review parte quando Paolo conferma.",
+   "note": "storyboard verbatim. EITHER/OR, same branch as above: if Agentiko drove the run itself the recorder emits \"Agentiko reached for the button. Even then, the run starts only when Paolo confirms.\" -> \"Agentiko ha premuto il pulsante da solo. Anche così, la review parte solo quando Paolo conferma.\" Count is 1 either way - see the .md"
+  },
+  {
+   "en": "The same run, reading the same day.",
+   "it": "La stessa review, sulla stessa giornata.",
+   "note": "storyboard verbatim"
+  },
+  {
+   "en": "Completed — the review took {m} min {s} s to read the day.",
+   "it": "Completed — la review ha letto la giornata in {m} min {s} s.",
+   "note": "f-string. runtime values: minutes and seconds. Same line as ch6-hand"
+  },
+  {
+   "en": "Each proposal tied to one of the day's failures.",
+   "it": "Ogni proposta legata a uno degli errori della giornata.",
+   "note": "storyboard verbatim"
+  },
+  {
+   "en": "Agentiko read the run and its proposals — Agentiko's turn took {m} min {s} s.",
+   "it": "Agentiko ha letto il run e le sue proposte — il turno di Agentiko è durato {m} min {s} s.",
+   "note": "t.waited(). runtime values: minutes and seconds. Tail reused verbatim from takes/ch1-b/cues-it.json"
+  },
+  {
+   "en": "The repository proposed was {repo}. Paolo settles it: {WANT_REPO}.",
+   "it": "Il repository proposto era {repo}. Decide Paolo: {WANT_REPO}.",
+   "note": "CONDITIONAL — emitted ONLY if the prefilled repository is not krateo-blueprints/meetup-site (expect it to be wrong, as in the 2026-10-06 rehearsal). If the prefill already matches, this line is NOT emitted and ch6-agent is 12 captions, not 13. runtime values: the proposed repo and WANT_REPO. My wording - see the .md"
+  },
+  {
+   "en": "Agentiko fills the form. Paolo submits it.",
+   "it": "Agentiko compila il form. Paolo lo invia.",
+   "note": "storyboard verbatim"
+  },
+  {
+   "en": "Agentiko never submits. This press is Paolo's.",
+   "it": "Agentiko non invia mai. Questo click è di Paolo.",
+   "note": "Not in the storyboard. Built on its 'Paolo lo invia' - see the .md"
+  },
+  {
+   "en": "Confirmed. Krateo commits the file to a branch and opens the pull request.",
+   "it": "Confermato. Krateo committa il file su un branch e apre la pull request.",
+   "note": "Same adaptation as ch6-hand - see the .md"
+  },
+  {
+   "en": "A reviewed change, opened from a review.",
+   "it": "Una modifica revisionata, aperta da una review.",
+   "note": "storyboard verbatim"
+  },
+  {
+   "en": "Agentiko read the day and filled the form. Every write today was a person's.",
+   "it": "Agentiko ha letto la giornata e compilato il form. Ogni scrittura di oggi è stata di una persona.",
+   "note": "Not in the storyboard. Built on 'Marta conferma ogni scrittura' and 'Nulla viene scritto finché una persona non conferma.' - see the .md"
+  }
+ ]
+}

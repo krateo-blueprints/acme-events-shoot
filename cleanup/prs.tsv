@@ -1,0 +1,30 @@
+publish-aws-ec2-instance	krateo-blueprints/blueprint-daniela	1	open	false	builder/aws-ec2-instance
+publish-bp-v1-20261002-1	krateo-blueprints/bp-v1-20261002-1	1	open	false	builder/bp-v1-20261002-1
+publish-bp-v2-20261002-1	krateo-blueprints/bp-v2-20261002-1	1	open	false	builder/bp-v2-20261002-1
+publish-cb-v1-20261002-1	krateo-platformops/cb-v1-20261002-1	1	open	false	builder/cb-v1-20261002-1
+publish-cb-v2-20261002-1	krateo-platformops/cb-v2-20261002-1	1	open	false	builder/cb-v2-20261002-1
+publish-composer-demo-921a	krateo-blueprints/demo-service-catalog	4	open	false	builder/composer-demo-921a
+publish-composer-demo-921b	krateo-blueprints/demo-service-catalog	5	open	false	builder/composer-demo-921b
+publish-composer-demo-922a	krateo-blueprints/demo-service-catalog	7	open	false	builder/composer-demo-922a
+publish-itbench-runner	krateo-blueprints/blueprints	null		null	builder/itbench-runner
+publish-mongodb	krateo-blueprints/test-mongodb-db	2	open	false	builder/mongodb
+publish-pb-v1-20261002-1	krateo-blueprints/pb-v1-20261002-1	1	open	false	builder/pb-v1-20261002-1
+publish-pb-v2-20261005-3	krateo-blueprints/pb-v2-20261005-3	1	open	false	builder/pb-v2-20261005-3
+publish-pet	krateo-platformops/krateo-oas	null		null	builder/pet
+publish-petstore	krateo-platformops/petstore	1	closed	true	builder/petstore
+publish-platform-services	krateo-blueprints/demo-service-catalog	3	open	false	builder/platform-services
+publish-pod-sizing-demo	krateo-blueprints/demo-service-catalog	8	open	false	builder/pod-sizing-demo
+publish-pod-sizing-e13	krateo-blueprints/demo-service-catalog	15	open	false	builder/pod-sizing-e13
+publish-pod-sizing-e3	krateo-blueprints/demo-service-catalog	13	open	false	builder/pod-sizing-e3
+publish-pod-sizing-e7	krateo-blueprints/demo-service-catalog	14	open	false	builder/pod-sizing-e7
+publish-pod-sizing-v1a	krateo-blueprints/demo-service-catalog	12	open	false	builder/pod-sizing-v1a
+publish-pod-sizing-v1b	krateo-blueprints/demo-service-catalog	16	open	false	builder/pod-sizing-v1b
+publish-pod-sizing-v2	krateo-blueprints/demo-service-catalog	6	open	false	builder/pod-sizing-v2
+publish-pod-sizing-v2-final	krateo-blueprints/demo-service-catalog	9	open	false	builder/pod-sizing-v2-final
+publish-pod-sizing-v2-take3	krateo-blueprints/demo-service-catalog	10	open	false	builder/pod-sizing-v2-take3
+publish-pod-sizing-v2a	krateo-blueprints/demo-service-catalog	11	open	false	builder/pod-sizing-v2a
+publish-service-directory	krateo-blueprints/krateo-demo-pages	null		null	builder/service-directory
+publish-service-register	krateo-blueprints/demo-service-catalog	2	open	false	builder/service-register
+publish-sock-shop	krateo-blueprints/blueprints	null		null	builder/sock-shop
+publish-team-catalog	krateo-blueprints/krateo-demo-pages	null		null	builder/team-catalog
+publish-team-health	krateo-blueprints/demo-destination	null		null	builder/team-health

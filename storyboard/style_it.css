@@ -1,0 +1,39 @@
+
+/* comic strip: inked panels, two across, the speech bubble above the character who says it */
+:root{--floor:#e6ecf1;--bubble-bg:#ffffff;--bubble-ink:#121a21;--panel-line:#121a21}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){--floor:#1d2731;--bubble-bg:#f4f7fa;--bubble-ink:#121a21;--panel-line:#c9d4de}}
+:root[data-theme="dark"]{--floor:#1d2731;--bubble-bg:#f4f7fa;--bubble-ink:#121a21;--panel-line:#c9d4de}
+.strip-lbl{margin-top:26px}
+.strip{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin-top:8px}
+@media (max-width:700px){.strip{grid-template-columns:1fr}}
+.panel{position:relative;background:var(--surface);border:2.5px solid var(--panel-line);border-radius:5px;
+  padding:52px 16px 0;display:flex;flex-direction:column;justify-content:flex-end;gap:12px;min-height:340px;overflow:hidden}
+.panel svg{width:100%;height:auto;display:block;margin:0 -16px;width:calc(100% + 32px)}
+.narr{position:absolute;top:0;left:0;background:#ffd166;color:#121a21;font-family:var(--f-mono);font-size:13px;
+  font-weight:600;letter-spacing:.07em;text-transform:uppercase;padding:6px 12px;
+  border-right:2.5px solid var(--panel-line);border-bottom:2.5px solid var(--panel-line)}
+.bubbles{display:flex;flex-direction:column;gap:14px}
+.bubble{position:relative;align-self:flex-start;max-width:84%;background:var(--bubble-bg);color:var(--bubble-ink);
+  border:2.5px solid #121a21;border-radius:18px;padding:11px 15px;
+  font-family:"Comic Neue","Comic Sans MS","Chalkboard SE",cursive;font-size:19px;font-weight:600;line-height:1.35;
+  text-wrap:pretty}
+.bubble.b1{align-self:flex-end}
+.bubble b{font-weight:800}
+.bubble::after{content:"";position:absolute;left:var(--tail,20%);bottom:-11px;margin-left:-9px;width:17px;height:17px;
+  background:var(--bubble-bg);border-right:2.5px solid #121a21;border-bottom:2.5px solid #121a21;
+  transform:skewX(22deg) rotate(45deg)}
+.person .pn{display:flex;align-items:center;gap:8px}
+.dot{width:12px;height:12px;border-radius:50%;display:inline-block;border:1.5px solid var(--ink)}
+.cover-fig{margin:0}
+.cover-fig figcaption{font-family:var(--f-mono);font-size:11px;color:var(--ink-2);margin-top:6px}
+.st.done{background:#dff5e8;color:#1c7c4a}
+
+/* a finished take, in the slot its cover card would otherwise hold */
+.film-wrap{margin:0}
+.film{display:block;width:100%;height:auto;aspect-ratio:16/9;background:#0b1620;border-radius:6px;
+  border:1px solid var(--line,#2a3744)}
+.film-note{font-family:var(--f-mono);font-size:11px;color:var(--ink-2);margin:6px 0 0}
+
+.ask .turn{display:inline-block;font-size:11px;letter-spacing:.06em;text-transform:uppercase;
+  opacity:.62;margin-right:7px;vertical-align:1px}
+.ask p + p{margin-top:9px}

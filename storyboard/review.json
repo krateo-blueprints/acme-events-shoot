@@ -1,0 +1,548 @@
+[
+ {
+  "file": "build.py",
+  "old": "<title>The EventSite Story</title>",
+  "new": "<title>A Day at Acme Events</title>",
+  "reason": "Page title: short specific name, no kind name."
+ },
+ {
+  "file": "build.py",
+  "old": "<h1>The EventSite Story</h1>",
+  "new": "<h1>A Day at Acme Events</h1>",
+  "reason": "Heading matches the new title."
+ },
+ {
+  "file": "build.py",
+  "old": "Kind <b>Pet</b>",
+  "new": "Kind <b>Form</b>",
+  "reason": "Pet-shop leftover; chapter 1's kind is Form."
+ },
+ {
+  "file": "build.py",
+  "old": "turns its feedback API into a kind",
+  "new": "turns Typeform's forms API into a kind",
+  "reason": "The API is Typeform's, not Acme's."
+ },
+ {
+  "file": "build.py",
+  "old": "replicas ready, catalog entry, health.\", None)",
+  "new": "replicas ready, feedback form, health.\", None)",
+  "reason": "'Catalog entry' was the Pet; the site's dependent is the feedback Form (Italian already fixed)."
+ },
+ {
+  "file": "build.py",
+  "old": "replicas ready, catalog entry and health, failing first.",
+  "new": "replicas ready, feedback form and health, failing first.",
+  "reason": "Same leftover in the Agentiko ask; Italian ask already says feedback form."
+ },
+ {
+  "file": "build.py",
+  "old": "image, catalog name;",
+  "new": "image, survey title;",
+  "reason": "Survey title is the blueprint's parameter; catalog name was the Pet."
+ },
+ {
+  "file": "build.py",
+  "old": "The catalog entry first, then the web app.",
+  "new": "The feedback form and the VM first, then the web app.",
+  "reason": "Matches S1/S2 in chapter 2 and the Italian."
+ },
+ {
+  "file": "build.py",
+  "old": "Luca may create and edit Event sites in it.",
+  "new": "Luca may create and edit EventSites in it.",
+  "reason": "RBAC is on the kind; 'Event sites' is the page title."
+ },
+ {
+  "file": "build.py",
+  "old": "area=\"/blueprints → composition detail\"",
+  "new": "area=\"/marketplace → composition detail\"",
+  "reason": "The script starts in the Marketplace; Italian says /marketplace."
+ },
+ {
+  "file": "build.py",
+  "old": "tag=\"A wrong value, read on the page, fixed in the form.\", length=\"about 110 s\"",
+  "new": "tag=\"A wrong value, read on the page, fixed in the form.\", length=\"about 130 s\"",
+  "reason": "Drift scenes were added; Italian already says 130 s."
+ },
+ {
+  "file": "build.py",
+  "old": "result=f\"{A['c4']} is Ready and green on the Event sites page.\"",
+  "new": "result=f\"{A['c4']} is Ready and green on the Event sites page, and its VM stays as declared.\"",
+  "reason": "Result must cover the drift scene; matches the Italian."
+ },
+ {
+  "file": "build.py",
+  "old": "(\"Back in the portal: the VM drifts, Config Connector restores it\"",
+  "new": "(\"Back in the portal (cut, real wait captioned): Config Connector restores the VM\"",
+  "reason": "The drift happens in GCP, and the revert takes minutes; the wait must be stated."
+ },
+ {
+  "file": "build.py",
+  "old": "in the event site's resources.",
+  "new": "in the meetup site's resources.",
+  "reason": "Track B builds meetup-site (see decisions)."
+ },
+ {
+  "file": "build.py",
+  "old": "result=\"The incident is Resolved; the meetup site is Ready.\"",
+  "new": "result=f\"The incident is Resolved; {B['c5']} is Ready.\"",
+  "reason": "Name the composition like every other result."
+ },
+ {
+  "file": "build.py",
+  "old": "<p class='want'>Wants: {e(v[3])}.</p>",
+  "new": "<p class='want'>{e(v[3][:1].upper() + v[3][1:])}.</p>",
+  "reason": "Renders 'Wants: wants ...'."
+ },
+ {
+  "file": "build.py",
+  "old": "\"wants yesterday's failures to be impossible tomorrow\"",
+  "new": "\"wants today's failures to be impossible tomorrow\"",
+  "reason": "Paolo reviews the same day (chapter 6, Italian)."
+ },
+ {
+  "file": "build.py",
+  "old": "build parallel, named artifacts on different days.",
+  "new": "build parallel, named artifacts on the same day.",
+  "reason": "Internal comment contradicts 'Everything is filmed today'."
+ },
+ {
+  "file": "build.py",
+  "old": "the EventSite Story, 6 chapters",
+  "new": "A Day at Acme Events, 6 chapters",
+  "reason": "Docstring follows the title."
+ },
+ {
+  "file": "chapters12.py",
+  "old": "\"One Kind, Form: created",
+  "new": "\"One kind, Form: created",
+  "reason": "Capital K inconsistent with prose elsewhere."
+ },
+ {
+  "file": "chapters12.py",
+  "old": "\"Kind shown as typed\"",
+  "new": "\"Kind EventSite shown, derived from the name\"",
+  "reason": "Caption says derived, not typed."
+ },
+ {
+  "file": "chapters12.py",
+  "old": "(\"Marketplace: EventSite tile → Install\", ",
+  "new": "(\"Marketplace: EventSite tile → Install, namespace demo-system\", ",
+  "reason": "Align with the Italian step, which names the namespace."
+ },
+ {
+  "file": "story_data.py",
+  "old": "Next: an event site that declares its own.",
+  "new": "Next: an event site that declares its own form.",
+  "reason": "'Its own' has no noun."
+ },
+ {
+  "file": "story_data.py",
+  "old": "This web server answers 404 there,",
+  "new": "Their web server answers 404 there,",
+  "reason": "'This' has no referent."
+ },
+ {
+  "file": "story_data.py",
+  "old": "Tomorrow's teams get a form that won't let them make today's mistakes.",
+  "new": "Once it merges, tomorrow's teams get a form that won't let them make today's mistakes.",
+  "reason": "Only a PR exists at this point."
+ },
+ {
+  "file": "story_data.py",
+  "old": "\"By hand builds acme-feedback, event site, event sites; with Agentiko builds event-feedback, meetup site, meetup sites. Compositions go in demo-system.\"",
+  "new": "\"By hand: acme-feedback, event-site, event-sites, spring-summit, devday-milan. With Agentiko: event-feedback, meetup-site, meetup-sites, autumn-summit, devday-rome. Compositions go in demo-system.\"",
+  "reason": "Names are slugs; compositions were missing."
+ },
+ {
+  "file": "build_it.py",
+  "old": "<title>La storia delEventSite</title>",
+  "new": "<title>Una giornata in Acme Events</title>",
+  "reason": "Broken rename ('delEventSite'); new title."
+ },
+ {
+  "file": "build_it.py",
+  "old": "<p class='want'>{e(L['wants'])}: {e(v[3])}.</p>",
+  "new": "<p class='want'>{e(v[3][:1].upper() + v[3][1:])}.</p>",
+  "reason": "Renders 'Vuole: vuole ...'."
+ },
+ {
+  "file": "build_it.py",
+  "old": "role=\"img\" aria-hidden=\"true\"",
+  "new": "aria-hidden=\"true\"",
+  "reason": "Strip SVG is decorative; role=img plus aria-hidden contradict each other."
+ },
+ {
+  "file": "it_content.py",
+  "old": "title=\"La storia delEventSite\"",
+  "new": "title=\"Una giornata in Acme Events\"",
+  "reason": "Broken rename; new title."
+ },
+ {
+  "file": "it_content.py",
+  "old": "alil sito dell'evento stesso",
+  "new": "al sito dell'evento stesso",
+  "reason": "Broken article from the rename."
+ },
+ {
+  "file": "it_content.py",
+  "old": "nelle resources delil sito dell'evento.",
+  "new": "nelle resources del meetup site.",
+  "reason": "Broken article; this is track B (meetup-site)."
+ },
+ {
+  "file": "it_content.py",
+  "old": "\"La correzione è un valore delil sito dell'evento:",
+  "new": "\"La correzione è un valore del sito dell'evento:",
+  "reason": "Broken article."
+ },
+ {
+  "file": "it_content.py",
+  "old": "\"applyAction = patch dello spec delEventSite\"",
+  "new": "\"applyAction = patch dello spec dell'EventSite\"",
+  "reason": "Broken article."
+ },
+ {
+  "file": "it_content.py",
+  "old": "sulil sito dell'evento stesso, non sulla sua Deployment.",
+  "new": "sul sito dell'evento stesso, non sul suo Deployment.",
+  "reason": "Broken article; masculine Deployment (if feminine is kept: 'non sulla sua Deployment')."
+ },
+ {
+  "file": "it_content.py",
+  "old": "result=\"L'incidente è Resolved; lo meetup site è Ready.\"",
+  "new": "result=f\"L'incidente è Resolved; {B['c5']} è Ready.\"",
+  "reason": "Wrong article 'lo'; name the composition."
+ },
+ {
+  "file": "it_content.py",
+  "old": "dello meetup site torna a /.",
+  "new": "del meetup site torna a /.",
+  "reason": "Wrong article."
+ },
+ {
+  "file": "it_content.py",
+  "old": "trasforma l'API dei suoi moduli di feedback in un kind",
+  "new": "trasforma l'API dei moduli di Typeform in un kind",
+  "reason": "The API is Typeform's."
+ },
+ {
+  "file": "it_content.py",
+  "old": "Prossimo passo: un sito per l'evento che dichiara il suo.",
+  "new": "Prossimo passo: un sito dell'evento che dichiara il proprio modulo.",
+  "reason": "'Il suo' has no noun."
+ },
+ {
+  "file": "it_content.py",
+  "old": "ticket per Marta, che lo crea a mano in Typeform e incolla il link nel ticket.",
+  "new": "ticket per Marta: lo crea a mano in Typeform e ne incolla il link nella risposta.",
+  "reason": "'ticket' repeated."
+ },
+ {
+  "file": "it_content.py",
+  "old": "Lo scrive una volta sola, come blueprint con un form che qualsiasi team può compilare, e la sua CI lo porta nel Marketplace.",
+  "new": "Mette tutto per iscritto una volta sola, come blueprint con un form che qualsiasi team può compilare, e la CI della blueprint la porta nel Marketplace.",
+  "reason": "Pronoun/gender agreement with blueprint."
+ },
+ {
+  "file": "it_content.py",
+  "old": "open=\"10:30. Un sito per un evento è sempre le stesse quattro cose.",
+  "new": "open=\"10:30. Il sito di un evento è fatto sempre delle stesse quattro cose.",
+  "reason": "Natural Italian."
+ },
+ {
+  "file": "it_content.py",
+  "old": "un posto solo per vederli tutti.",
+  "new": "un unico posto per vederli tutti.",
+  "reason": "Natural Italian."
+ },
+ {
+  "file": "it_content.py",
+  "old": "la stessa cosa: il mio è su?",
+  "new": "la stessa cosa: il mio è online?",
+  "reason": "'È su' is slang for an external audience."
+ },
+ {
+  "file": "it_content.py",
+  "old": "(\"luca\", \"Il mio sito è su?\")",
+  "new": "(\"luca\", \"Il mio sito è online?\")",
+  "reason": "Same, in the strip."
+ },
+ {
+  "file": "it_content.py",
+  "old": "con dati live e quelli in errore in cima.",
+  "new": "con dati in tempo reale e quelli in errore in cima.",
+  "reason": "Anglicism."
+ },
+ {
+  "file": "it_content.py",
+  "old": "Alle 14:00 ordina il primo team.",
+  "new": "Alle 14:00 arriva il primo ordine.",
+  "reason": "Natural word order."
+ },
+ {
+  "file": "it_content.py",
+  "old": "copiando le dimensioni dal ticket dell'anno scorso. Un numero è sbagliato in un modo che Kubernetes rifiuta:",
+  "new": "copiando i valori di CPU e memoria dal ticket dell'anno scorso. Un numero è sbagliato, e Luca non sa che Kubernetes lo rifiuta:",
+  "reason": "'Dimensioni' is a calque of 'sizes'; restores 'didn't know'."
+ },
+ {
+  "file": "it_content.py",
+  "old": "e lui corregge nello stesso form.",
+  "new": "e lui lo corregge nello stesso form che ha compilato.",
+  "reason": "Missing object."
+ },
+ {
+  "file": "it_content.py",
+  "old": "ridimensiona a mano la VM dalla console cloud, e la piattaforma la rimette com'era dichiarata.",
+  "new": "ridimensiona a mano la VM del check-in dalla console di Google Cloud, e la piattaforma la riporta a come il sito la dichiara.",
+  "reason": "Which VM, and who declares it."
+ },
+ {
+  "file": "it_content.py",
+  "old": "beat=\"Il team DevDay Milan ordina il suo sito con le sue convenzioni, compreso un health check su /healthz. Questo web server lì risponde 404,",
+  "new": "beat=\"Il team di DevDay Milan ordina il proprio sito con le proprie convenzioni, compreso un health check su /healthz. Ma il loro web server su quel path risponde 404,",
+  "reason": "Natural Italian; 'questo' has no referent."
+ },
+ {
+  "file": "it_content.py",
+  "old": "need=\"Il team DevDay Milan ordina un secondo sito e imposta l'health check su /healthz, la sua convenzione.",
+  "new": "need=\"Il team di DevDay Milan ordina un secondo sito e imposta l'health check su /healthz, secondo la propria convenzione.",
+  "reason": "Natural Italian."
+ },
+ {
+  "file": "it_content.py",
+  "old": "open=\"15:30, reperibilità.",
+  "new": "open=\"15:30, SRE di turno.",
+  "reason": "'Reperibilità' alone reads oddly as a role."
+ },
+ {
+  "file": "it_content.py",
+  "old": "\"SRE di reperibilità\"",
+  "new": "\"SRE di turno\"",
+  "reason": "Natural role name."
+ },
+ {
+  "file": "it_content.py",
+  "old": "la lancia adesso. Legge la giornata, l'ordine rifiutato e l'incidente, e propone modifiche alla blueprint EventSite perché il prossimo team non possa fare nessuno dei due errori.",
+  "new": "la lancia adesso. La review legge la giornata, l'ordine rifiutato e l'incidente, e propone modifiche alla blueprint event-site perché il prossimo team non possa ripetere nessuno dei due errori.",
+  "reason": "Subject read as Paolo; blueprint slug."
+ },
+ {
+  "file": "it_content.py",
+  "old": "la lancia adesso. Legge la giornata, l'ordine rifiutato e l'incidente, e propone modifiche. Paolo",
+  "new": "la lancia adesso. La review legge la giornata, l'ordine rifiutato e l'incidente, e propone modifiche. Paolo",
+  "reason": "Subject read as Paolo."
+ },
+ {
+  "file": "it_content.py",
+  "old": "Paolo non ne vuole nessuno domani.",
+  "new": "Domani Paolo non ne vuole nemmeno uno.",
+  "reason": "Natural Italian."
+ },
+ {
+  "file": "it_content.py",
+  "old": "Domani i team avranno un form che non permette gli errori di oggi.",
+  "new": "Una volta approvata, domani i team avranno un form che non lascia ripetere gli errori di oggi.",
+  "reason": "Only a PR exists; mirrors the English fix."
+ },
+ {
+  "file": "it_content.py",
+  "old": "La piattaforma legge la sua giornata e propone la modifica che evita che succeda di nuovo.",
+  "new": "La piattaforma rilegge la propria giornata e propone la modifica perché non succeda più.",
+  "reason": "Clumsy 'che evita che'."
+ },
+ {
+  "file": "it_content.py",
+  "old": "lo ha reso self-service, e cosa è successo quando i primi due team lo hanno usato.",
+  "new": "ha reso tutto self-service, e cosa è successo quando i primi due team l'hanno usato.",
+  "reason": "'Lo' had no clear referent."
+ },
+ {
+  "file": "it_content.py",
+  "old": "(\"Due serie, due serie di nomi\", \"A mano: acme-feedback, event-site, event-sites. Con Agentiko: event-feedback, meetup-site, meetup-sites.",
+  "new": "(\"Due serie, nomi distinti\", \"A mano: acme-feedback, event-site, event-sites, spring-summit, devday-milan. Con Agentiko: event-feedback, meetup-site, meetup-sites, autumn-summit, devday-rome.",
+  "reason": "'serie' repeated; compositions missing."
+ },
+ {
+  "file": "it_content.py",
+  "old": "l'Alert seminato",
+  "new": "l'Alert preconfigurato",
+  "reason": "'Seminato' is a calque of 'seeded'."
+ },
+ {
+  "file": "it_content.py",
+  "old": "come la persona;",
+  "new": "con l'identità di chi la applica;",
+  "reason": "Calque of 'as the person'."
+ },
+ {
+  "file": "it_content.py",
+  "old": "nell'Helm repository dell'org",
+  "new": "nel repository Helm dell'organizzazione",
+  "reason": "Word order and abbreviation."
+ },
+ {
+  "file": "it_content.py",
+  "old": "prima della take del capitolo 1.",
+  "new": "prima della ripresa del capitolo 1.",
+  "reason": "Anglicism."
+ },
+ {
+  "file": "it_content.py",
+  "old": "Marta trasforma la sua API dei moduli in un kind Kubernetes.",
+  "new": "Marta trasforma l'API dei moduli di Typeform in un kind Kubernetes.",
+  "reason": "'Sua' ambiguous."
+ },
+ {
+  "file": "it_content.py",
+  "old": "\"Preview: il form che si compilerà per creare un Form: titolo, domande, impostazioni.\"",
+  "new": "\"Preview: il form con cui si crea un Form, con titolo, domande e impostazioni.\"",
+  "reason": "Double colon, awkward future."
+ },
+ {
+  "file": "it_content.py",
+  "old": "elenca una claim",
+  "new": "elenca un solo claim",
+  "reason": "Gender; 'one' was lost."
+ },
+ {
+  "file": "it_content.py",
+  "old": "il Typeform vero",
+  "new": "il modulo vero su Typeform",
+  "reason": "Typeform is the product, not the form."
+ },
+ {
+  "file": "it_content.py",
+  "old": "Unita, registrata, collegata al token.",
+  "new": "Unito, registrato, collegato al token.",
+  "reason": "Subject is the controller (masculine)."
+ },
+ {
+  "file": "it_content.py",
+  "old": "need=\"In Acme un sito per l'evento è sempre le stesse quattro cose:",
+  "new": "need=\"In Acme il sito di un evento è fatto sempre delle stesse quattro cose:",
+  "reason": "Natural Italian."
+ },
+ {
+  "file": "it_content.py",
+  "old": "cos'è un sito per l'evento,",
+  "new": "cos'è il sito di un evento,",
+  "reason": "Natural Italian."
+ },
+ {
+  "file": "it_content.py",
+  "old": "f\"Pubblicazione su krateo-blueprints/{A['bp']}.\", \"Riga nell'hub #1\"",
+  "new": "f\"Pubblicazione su krateo-blueprints/{A['bp']}.\", \"Riga #1 nell'hub\"",
+  "reason": "Word order."
+ },
+ {
+  "file": "it_content.py",
+  "old": "f\"Pubblicazione su krateo-blueprints/{A['page']}.\", \"Riga nell'hub #1\"",
+  "new": "f\"Pubblicazione su krateo-blueprints/{A['page']}.\", \"Riga #1 nell'hub\"",
+  "reason": "Word order."
+ },
+ {
+  "file": "it_content.py",
+  "old": "prima della conferma di Marta.\", \"Riga nell'hub #1\"",
+  "new": "prima della conferma di Marta.\", \"Riga #1 nell'hub\"",
+  "reason": "Word order."
+ },
+ {
+  "file": "it_content.py",
+  "old": "\"Una torta della salute dei siti degli eventi: Ready, Progressing, Failing.\"",
+  "new": "\"Un grafico a torta dello stato dei siti: Ready, Progressing, Failing.\"",
+  "reason": "'Torta della salute' is unnatural."
+ },
+ {
+  "file": "it_content.py",
+  "old": "\"Una torta della salute e una tabella, con dati live.\"",
+  "new": "\"Un grafico a torta sullo stato e una tabella, con dati in tempo reale.\"",
+  "reason": "Same, in the strip."
+ },
+ {
+  "file": "it_content.py",
+  "old": "calcola la salute dalle sue condition.",
+  "new": "calcola lo stato di salute dalle sue condition.",
+  "reason": "Natural Italian."
+ },
+ {
+  "file": "it_content.py",
+  "old": "restituisce dati puri;",
+  "new": "restituisce solo i dati;",
+  "reason": "Natural Italian."
+ },
+ {
+  "file": "it_content.py",
+  "old": "Può esistere un sito per l'evento di esempio,",
+  "new": "Può esistere un sito di esempio,",
+  "reason": "Awkward."
+ },
+ {
+  "file": "it_content.py",
+  "old": "title=\"Ordinare un sito per l'evento\"",
+  "new": "title=\"Ordinare il sito di un evento\"",
+  "reason": "Natural Italian."
+ },
+ {
+  "file": "it_content.py",
+  "old": "la richiesta di CPU supera il limite di CPU, e Kubernetes lo rifiuta.",
+  "new": "la richiesta di CPU supera il limite, e Kubernetes la rifiuta.",
+  "reason": "Pronoun agreement; repetition."
+ },
+ {
+  "file": "it_content.py",
+  "old": "copiando le dimensioni da un vecchio ticket",
+  "new": "copiando i valori da un vecchio ticket",
+  "reason": "Calque of 'sizes'."
+ },
+ {
+  "file": "it_content.py",
+  "old": "\"Una pagina, tutti i siti degli eventi in salute.\"",
+  "new": "\"Una pagina, e tutti i siti sono in salute.\"",
+  "reason": "Verbless, heavy."
+ },
+ {
+  "file": "it_content.py",
+  "old": "\"Di nuovo nel portale: la VM devia, Config Connector la ripristina\"",
+  "new": "\"Di nuovo nel portale (taglio, attesa reale in didascalia): Config Connector ripristina la VM\"",
+  "reason": "'Devia' is wrong; revert takes minutes."
+ },
+ {
+  "file": "it_content.py",
+  "old": "(\"luca\", \"…ed è già tornata com'era!\")",
+  "new": "(\"luca\", \"…e Config Connector l'ha rimessa com'era!\")",
+  "reason": "'Già' overstates a minutes-long revert; names who restored it."
+ },
+ {
+  "file": "it_content.py",
+  "old": "\"Un altro team ordina un sito per l'evento. Il suo health check è /healthz.\"",
+  "new": "\"Un altro team ordina il sito del suo evento. Il suo health check è /healthz.\"",
+  "reason": "Natural Italian."
+ },
+ {
+  "file": "it_content.py",
+  "old": "start=[\"I capitoli 4 e 5 di questa serie sono stati girati oggi.\", \"Run review now",
+  "new": "start=[\"I capitoli 4 e 5 di questa serie sono stati girati poco prima, oggi stesso.\", \"Run review now",
+  "reason": "Clarifies order within the day."
+ },
+ {
+  "file": "it_content.py",
+  "old": "start=[\"I capitoli 4 e 5 di questa serie sono stati girati oggi.\"],",
+  "new": "start=[\"I capitoli 4 e 5 di questa serie sono stati girati poco prima, oggi stesso.\"],",
+  "reason": "Same, Agentiko take."
+ },
+ {
+  "file": "it_content.py",
+  "old": "\"Bene. Ne parliamo stasera.\"",
+  "new": "\"Bene. Ne parliamo alla review.\"",
+  "reason": "Ties to chapter 6."
+ },
+ {
+  "file": "it_content.py",
+  "old": "\"Mette online un sito per ogni evento.",
+  "new": "\"Mette online un sito temporaneo per ogni evento.",
+  "reason": "Restores 'short-lived'."
+ }
+]

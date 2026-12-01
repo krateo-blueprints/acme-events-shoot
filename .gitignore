@@ -1,0 +1,34 @@
+# The shoot harness is ~800 KB of source sitting inside a 3.7 GB working directory.
+# Everything large here is either output or credential-bearing, and neither belongs in history.
+
+# ---- CREDENTIAL-BEARING. Never commit. ----------------------------------------------------------
+# Chromium persistent profiles, one per persona. Each holds a LIVE portal session: localStorage
+# K_user carries a signed JWT that rec_common.token_life() decodes, plus cookies and the browser's
+# own credential stores. ~476 MB, and the tokens are valid for roughly a day after each signin.
+pw-profile-*/
+
+# ---- OUTPUT. Regenerable, and far too large. ----------------------------------------------------
+# Finished takes: every chapter's webm (50-80 MB each), its cut mp4s, caption PNGs and slates.
+# 3.2 GB today. Once a webm is in history it is in history, so this is ignored from commit one.
+takes/
+
+# Built storyboard pages. build.py / build_it.py regenerate these from story_data.py, it_content.py
+# and blobs-storyboard-<lang>.json — all of which ARE committed. The pages embed two base64 logos,
+# so they are ~110-170 KB of generated noise per rebuild.
+storyboard/storyboard.html
+storyboard/storyboard-it.html
+storyboard/audience-en.html
+storyboard/audience-it.html
+artifacts/*.html
+
+# ---- SCRATCH ------------------------------------------------------------------------------------
+__pycache__/
+*.py[cod]
+*.bak
+.DS_Store
+
+# Point-in-time cluster dumps from the teardown work (kubectl -o json of RESTActions, blueprints,
+# CompositionDefinitions, repos, PRs). ~2 MB, stale the moment they were written, and reproducible
+# with the kubectl that made them. The scripts and notes beside them ARE kept.
+cleanup/*.json
+cleanup/*.jsonl
